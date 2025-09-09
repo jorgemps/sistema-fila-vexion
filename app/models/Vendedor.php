@@ -14,13 +14,27 @@ class Vendedor {
      * Busca todos os vendedores de uma loja
      */
     public function getByLoja($lojaId) {
-        $stmt = $this->db->prepare("
-            SELECT * FROM vendedores 
-            WHERE id_loja = ? 
-            ORDER BY nome
-        ");
-        $stmt->execute([$lojaId]);
-        return $stmt->fetchAll();
+        try {
+            $stmt = $this->db->prepare("
+                SELECT v.*, 
+                       CASE WHEN v.ultimo_atendimento IS NULL THEN 'Nunca' 
+                            ELSE DATE_FORMAT(v.ultimo_atendimento, '%d/%m/%Y %H:%i') 
+                       END as ultimo_atendimento_formatado
+                FROM vendedores v 
+                WHERE v.id_loja = ? 
+                ORDER BY v.nome ASC
+            ");
+            $stmt->execute([$lojaId]);
+            $result = $stmt->fetchAll();
+            
+            // Debug: log para verificar
+            error_log("Vendedor::getByLoja - Loja ID: $lojaId, Encontrados: " . count($result));
+            
+            return $result;
+        } catch (Exception $e) {
+            error_log("Erro em Vendedor::getByLoja: " . $e->getMessage());
+            return [];
+        }
     }
     
     /**

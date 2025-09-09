@@ -62,6 +62,21 @@ $apiConfig = $stmt->fetch();
 </nav>
 
 <div class="container">
+    <!-- Mensagens de Sucesso/Erro -->
+    <?php if (isset($_GET['success']) && $_GET['success'] == '1'): ?>
+        <div class="alert alert-success">
+            <i class="fas fa-check-circle"></i>
+            Vendedor criado com sucesso!
+        </div>
+    <?php endif; ?>
+
+    <?php if (isset($_GET['error']) && $_GET['error'] == '1'): ?>
+        <div class="alert alert-danger">
+            <i class="fas fa-exclamation-triangle"></i>
+            Erro ao criar vendedor. Tente novamente.
+        </div>
+    <?php endif; ?>
+
     <?php if (isset($_SESSION['success'])): ?>
         <div class="alert alert-success">
             <i class="fas fa-check-circle"></i>

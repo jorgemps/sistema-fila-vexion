@@ -130,9 +130,11 @@ switch ($action) {
             ];
             
             if ($vendedor->criar($dados)) {
-                $success = 'Vendedor criado com sucesso!';
+                $_SESSION['success_message'] = 'Vendedor criado com sucesso!';
+                redirect('?page=vendedores&success=1');
             } else {
-                $error = 'Erro ao criar vendedor.';
+                $_SESSION['error_message'] = 'Erro ao criar vendedor.';
+                redirect('?page=vendedores&error=1');
             }
         }
         break;
@@ -169,6 +171,12 @@ switch ($page) {
     case 'vendedores':
         $pageTitle = 'Gerenciar Vendedores - Sistema de Fila';
         break;
+    case 'relatorios':
+        $pageTitle = 'Relatórios - Sistema de Fila';
+        break;
+    case 'admin':
+        $pageTitle = 'Administração - Sistema de Fila';
+        break;
     case 'login':
         $pageTitle = 'Login - Sistema de Fila';
         break;
@@ -201,6 +209,12 @@ switch ($page) {
             break;
         case 'vendedores':
             include 'app/views/vendedores.php';
+            break;
+        case 'relatorios':
+            include 'app/views/relatorios.php';
+            break;
+        case 'admin':
+            include 'app/views/admin.php';
             break;
         default:
             include 'app/views/login.php';
