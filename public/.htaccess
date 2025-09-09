@@ -1,0 +1,111 @@
+# Sistema de Fila Vexion - Configuração Apache
+# Para uso na Hostinger
+
+# Habilitar reescrita de URL
+RewriteEngine On
+
+# Redirecionar para HTTPS (recomendado para produção)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Configurações de segurança
+# Ocultar informações do servidor
+ServerTokens Prod
+ServerSignature Off
+
+# Prevenir acesso a arquivos sensíveis
+<Files ~ "^\.">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.log$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.sql$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.sqlite$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Configurações de cache para arquivos estáticos
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/jpg "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 year"
+</IfModule>
+
+# Compressão GZIP
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+</IfModule>
+
+# Configurações de PHP
+<IfModule mod_php.c>
+    # Aumentar limite de memória se necessário
+    php_value memory_limit 256M
+    
+    # Configurar timezone
+    php_value date.timezone "America/Sao_Paulo"
+    
+    # Configurações de sessão
+    php_value session.gc_maxlifetime 3600
+    php_value session.cookie_lifetime 0
+    
+    # Configurações de upload
+    php_value upload_max_filesize 10M
+    php_value post_max_size 10M
+    
+    # Ocultar versão do PHP
+    php_flag expose_php Off
+</IfModule>
+
+# Página de erro personalizada (opcional)
+# ErrorDocument 404 /404.html
+# ErrorDocument 500 /500.html
+
+# Configurações de segurança adicionais
+<IfModule mod_headers.c>
+    # Prevenir clickjacking
+    Header always append X-Frame-Options SAMEORIGIN
+    
+    # Prevenir MIME type sniffing
+    Header set X-Content-Type-Options nosniff
+    
+    # Habilitar proteção XSS
+    Header set X-XSS-Protection "1; mode=block"
+    
+    # Configurar Content Security Policy (ajustar conforme necessário)
+    # Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com; font-src 'self' cdnjs.cloudflare.com;"
+</IfModule>
+
+# Bloquear acesso direto a diretórios sensíveis
+RedirectMatch 403 ^/app/
+RedirectMatch 403 ^/sql/
+RedirectMatch 403 ^/logs/
+
+# Configuração para URLs amigáveis (se necessário no futuro)
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_FILENAME} !-d
+# RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+

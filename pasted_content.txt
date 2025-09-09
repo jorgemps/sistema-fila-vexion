@@ -1,0 +1,304 @@
+{
+  "content": [
+    {
+      "cpf": "",
+      "email": "",
+      "id": "ad2c10e1-e557-4b79-49jd-602da3c3b",
+      "login": "D001",
+      "lojas": [
+        "14780238000000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-sj57-50dbdbc30",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-ld89-515363473",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a098-e2a02fe62",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "SABRINA DA SILVA"
+    },
+    {
+      "cpf": "",
+      "email": "",
+      "id": "73f590f7-be00-429d-skl09-65b5ff583",
+      "login": "D009",
+      "lojas": [
+        "14780238000000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-ks90-50dbdbc30",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-80sl-515363473",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-als0b-e2a02fe62",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "JULIANA DA SILVA"
+    },
+    {
+      "cpf": "",
+      "email": "",
+      "id": "3d2f30b3-e032-4205-23fs-4d0a1319b",
+      "login": "D824",
+      "lojas": [
+        "14780238000000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-abeb-50dbdbc30",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-803a-515363473",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a05b-e2a02fe62",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "RI - OPEN_DWT"
+    },
+    {
+      "cpf": "",
+      "email": "email@email.com",
+      "id": "b604a186-d4a4-426b-b375-5ebfsjasdjs",
+      "login": "asjdasd",
+      "lojas": [
+        "7536457000000",
+        "1478023800000",
+        "7536457000000",
+        "1478023800000",
+        "1478023800000",
+        "1478023800000",
+        "1478023800000",
+        "1478023800000"
+      ],
+      "marcas": [
+        {
+          "id": "6e2a19d7-f1b8-47c2-aadf-ac2e3f",
+          "lojas": [],
+          "nome": "TD"
+        },
+        {
+          "id": "577dbab0-6aba-4e32-abdc-a71a51a",
+          "lojas": [],
+          "nome": "TUFI DUEK"
+        },
+        {
+          "id": "48b7faf1-4579-491f-803a-5153634",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a05b-e2a02fe",
+          "lojas": [],
+          "nome": "ATIVO"
+        },
+        {
+          "id": "5166aac3-5f35-42db-abeb-50dbdbc",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "b180afbc-4f5b-4adb-819f-b89063e",
+          "lojas": [],
+          "nome": "COLCCI"
+        },
+        {
+          "id": "94e5e859-e409-4769-89db-54db625",
+          "lojas": [],
+          "nome": "FORUM"
+        },
+        {
+          "id": "5b86b00f-99a7-415a-bb8b-40e2d65",
+          "lojas": [],
+          "nome": "COCA COLA"
+        }
+      ],
+      "nome": "almode"
+    },
+    {
+      "cpf": "",
+      "email": "",
+      "id": "6ed151a2-0c67-46f2-8f36-94f3c16f3",
+      "login": "askdas234",
+      "lojas": [
+        "1478023800000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-abeb-50dbdbc30",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-803a-515363473",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a05b-e2a02fe62",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "ECOM - 822 OPEN OMNI"
+    },
+    {
+      "cpf": "",
+      "email": "",
+      "id": "65caa7ec-3841-4c51-b9ee-3a18583d3",
+      "login": "jsalds94",
+      "lojas": [
+        "14780238000000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-abeb-50dbdbc3",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-803a-51536347",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a05b-e2a02fe6",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "ECOM - 822 OPEN OMNI RETIRADA"
+    },
+    {
+      "cpf": "",
+      "email": "",
+      "id": "e549c21c-3f18-4c17-9c58-c931ce048",
+      "login": "sjsakas324",
+      "lojas": [
+        "1478023800000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-abeb-50dbdbc3",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-803a-515363473",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a05b-e2a02fe6",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "vendedor_evento"
+    },
+    {
+      "cpf": "16900949430",
+      "email": "",
+      "id": "93665d5a-122f-4d1a-bd18-9801fa266bd2",
+      "login": "8324823",
+      "lojas": [
+        "1478023800000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-abeb-50dbdbc",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-803a-51536347",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a05b-e2a02fe62",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "Juliana da Silva"
+    },
+    {
+      "cpf": "",
+      "email": "",
+      "id": "6b8214b1-75a2-4c28-924c-898bffa2c",
+      "login": "43823easd",
+      "lojas": [
+        "1478023800000"
+      ],
+      "marcas": [
+        {
+          "id": "5166aac3-5f35-42db-abeb-50dbdbc30",
+          "lojas": [],
+          "nome": "OPEN"
+        },
+        {
+          "id": "48b7faf1-4579-491f-803a-515363473",
+          "lojas": [],
+          "nome": "EXPEDIENTE"
+        },
+        {
+          "id": "f69ccc13-e232-4b71-a05b-e2a02fe62",
+          "lojas": [],
+          "nome": "ATIVO"
+        }
+      ],
+      "nome": "Carolina da Silva"
+    }
+  ],
+  "empty": false,
+  "first": true,
+  "last": true,
+  "number": 0,
+  "numberOfElements": 9,
+  "pageable": {
+    "offset": 0,
+    "pageNumber": 0,
+    "pageSize": 20,
+    "paged": true,
+    "sort": {
+      "empty": true,
+      "sorted": false,
+      "unsorted": true
+    },
+    "unpaged": false
+  },
+  "size": 20,
+  "sort": {
+    "empty": true,
+    "sorted": false,
+    "unsorted": true
+  },
+  "totalElements": 9,
+  "totalPages": 1
+}
